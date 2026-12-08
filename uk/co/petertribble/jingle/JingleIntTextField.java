@@ -56,16 +56,17 @@ public final class JingleIntTextField extends JTextField {
 	private static final long serialVersionUID = 1L;
 
 	@Override
-	public void insertString(final int offs, final String str,
+	public void insertString(final int offs,
+				 final String str,
 				 final AttributeSet a)
-            throws BadLocationException {
-		if (str == null) {
-		    return;
-		}
-		try {
-		    Integer.parseInt(str);
-		    super.insertString(offs, str, a);
-		} catch (NumberFormatException nfe) { }
+	        throws BadLocationException {
+	    if (str == null) {
+		return;
+	    }
+	    try {
+		Integer.parseInt(str);
+		super.insertString(offs, str, a);
+	    } catch (NumberFormatException nfe) { }
 	}
     }
 

@@ -93,12 +93,13 @@ public final class JingleInfoFrame extends JFrame implements ActionListener {
      * @param name The name of the resource to display.
      * @param type The mime type the contents should be displayed as.
      */
-    public JingleInfoFrame(final ClassLoader cl, final String name,
+    public JingleInfoFrame(final ClassLoader cl,
+			   final String name,
 			   final String type) {
 	String text;
 	try (InputStream is = cl.getResourceAsStream(name);
-	    BufferedReader br = new BufferedReader(
-			new InputStreamReader(is, StandardCharsets.UTF_8))) {
+	        BufferedReader br = new BufferedReader(
+		        new InputStreamReader(is, StandardCharsets.UTF_8))) {
 	    StringBuilder sb = new StringBuilder();
 	    String line;
 	    while ((line = br.readLine()) != null) {
